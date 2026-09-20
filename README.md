@@ -143,7 +143,7 @@ Tokenization is commonly used as a foundation for:
 
 * Sentiment Analysis
 * Text Classification
-* Named Entity Recognition
+* Named Entity Recognition (NER)
 * Information Retrieval
 * Machine Translation
 * Text Summarization
